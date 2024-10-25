@@ -1,4 +1,4 @@
-# Setup Basic Settings:
+# Setup Basic Settings
 
 First, you need to set the type of inventory (ie. CHEST, FURNACE, HOPPER, DROPPER, ...).
 Now, add the size (Only CHEST type can be modified: 9, 18, 27, 36, 45, 54).
