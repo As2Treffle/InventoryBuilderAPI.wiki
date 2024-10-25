@@ -53,7 +53,7 @@ attributes:
 
 You can use the placeholders from the PlaceholderAPI where you want.
 
-## Example with all settings:
+## Example with all settings
 
 ```yaml
 a:
