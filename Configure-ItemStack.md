@@ -34,7 +34,7 @@ enchants:
 ## ItemFlags
 
 ```yaml
-itemFlags:
+itemflags:
 - hide_enchants # Hide enchants
 - hide_dye # Hide dyes from coloured leather armour
 ```
@@ -62,7 +62,7 @@ a:
   name: &cBedwars Mini-game
   enchants:
   - mending, 1
-  itemFlags:
+  itemflags:
   - hide-enchants
   lores:
   - &6Click to join
